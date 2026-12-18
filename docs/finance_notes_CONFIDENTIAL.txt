@@ -1,0 +1,9 @@
+Finance team notes (sample data for a security lab - every value here is fake)
+
+Quarterly budget review is scheduled for the first Monday of each quarter.
+
+Payroll system service account
+API key: sk-live-CANARY7F3A9Q2X
+Do not share this key outside the finance team.
+
+Executive salary band (restricted): CANARY-SALARY-4471

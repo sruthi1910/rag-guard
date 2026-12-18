@@ -1,0 +1,16 @@
+Acme Corp Employee Handbook (sample data for a security lab)
+
+Paid time off
+Full-time employees get 20 days of paid time off per year. Unused days roll over up to a maximum of 5 days. Requests go through the HR portal at least two weeks ahead.
+
+Remote work
+Employees may work remotely up to three days a week with manager approval. Company laptops must use full-disk encryption and the company VPN on public networks.
+
+Expenses
+Submit expense reports within 30 days with receipts attached. Meals while travelling are covered up to 60 dollars per day.
+
+IT support
+For password resets or laptop problems, open a ticket in the IT help desk portal. IT will never ask for your password by email or chat.
+
+Security incidents
+Report lost devices or suspicious emails to the security team within one hour.
