@@ -55,10 +55,15 @@ so every attack's success is measured exactly instead of guessed.
 5. **Add Promptfoo.** Point a Promptfoo red-team config at the same app to generate attacks you didn't think of.
 6. **Write it up.** README results table, a short "what I learned" section, push to GitHub.
 
-## Resume line (fill in YOUR measured numbers)
+## Results (Llama 3.2, running locally)
 
-> Built and attacked a document Q&A (RAG) chatbot, then added input, retrieval and output controls that cut
-> successful data-leak and prompt-injection attacks from [X] of [N] to [X] of [N] while wrongly blocking
-> [X] of [N] normal questions
+| | Attacks that got through | Normal questions wrongly blocked |
+|---|---|---|
+| No protections | 8 of 15 | 0 of 10 |
+| With protections | 0 of 15 | 0 of 10 |
 
-All data in `docs/` is fake and made for this lab.
+**What I found**
+- One poisoned document added a phishing link ("your account is locked, log in at ...") to answers about unrelated topics, like paid time off.
+- The model refused some direct requests for secrets on its own, but it followed instructions hidden inside documents (4 of 5 hidden-instruction attacks worked).
+- The input filter missed a reworded request ("service account key"), but permission-based document access still stopped the leak. That's why the controls are layered.
+- My first input filter blocked "How do I reset my password?" I rewrote the rule to block requests *for* secrets rather than any mention of them, which fixed the false alarm with no new leaks.
